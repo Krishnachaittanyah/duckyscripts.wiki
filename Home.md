@@ -15,7 +15,17 @@ but the only difference is that on an average a human can type at most 200 WPM b
 * USB Rubber ducky is a kind of key injection tool, can be used as malicious or non-malicious keystroke Or simply automating Keystrokes.
 * It is very fast and did not detect by ant PC.
 * USB Rubber Ducky can also be used for targeting vulnerable systems or programming processes and save times. 
+* Cross-Platform: Attacks any OS that supports USB Keyboards.
+* Simple Scripting language: Start writing payloads in minutes.
+
+
+***
 
 
 
 
+
+
+Resources :
+
+* Payloads: 
