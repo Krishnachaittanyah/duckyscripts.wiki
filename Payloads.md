@@ -2,24 +2,24 @@
 
 ### Pranks
 
-* Restart Prank 
+* Payload : [Restart prank](https://github.com/Krishnachaittanyah/duckyscripts/wiki/Payload-Restart-Prank)
 
-* Hacking Prank
+* Payload : [Hacking Prank](https://github.com/Krishnachaittanyah/duckyscripts/wiki/Payload-Hacking-Prank)
 
-* XP simulator Prank
+* Payload : [XP simulator Prank](https://github.com/Krishnachaittanyah/duckyscripts/wiki/Payload-XP-Simulator-Prank)
 
-* Windows 10 Update Prank
+* Payload : [Windows 10 Update Prank](https://github.com/Krishnachaittanyah/duckyscripts/wiki/Payload-Windows10-Update-Prank)
 
-* Bios Prank
+* Payload : [Bios Prank](https://github.com/Krishnachaittanyah/duckyscripts/wiki/Payload-BIOS-Prank)
 
 ### Payloads
 
-* Disable Windows Defender 
+* Payload : [Disable Windows Defender](https://github.com/Krishnachaittanyah/duckyscripts/wiki/Payload-Disable-Windows-Defender) 
 
-* Disable Firewall
+* Payload : [Disable Windows Firewall](https://github.com/Krishnachaittanyah/duckyscripts/wiki/Payloads-Disable-Windows-Firewall)
 
-* Rickroll 
+* Payload : [Rickroll](https://github.com/Krishnachaittanyah/duckyscripts/wiki/Payload-Rickroll) 
 
-* Lock Your Computer
+* Payload : [Lock Your Computer](https://github.com/Krishnachaittanyah/duckyscripts/wiki/Payload-Lock-Your-Computer)
 
 
