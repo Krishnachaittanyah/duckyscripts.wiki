@@ -28,4 +28,4 @@ but the only difference is that on an average a human can type at most 200 WPM b
 
 Resources :
 
-* Payloads: 
+* Payloads: [Payloads](https://github.com/Krishnachaittanyah/duckyscripts/wiki/Payloads)
